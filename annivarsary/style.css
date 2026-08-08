@@ -1,0 +1,1029 @@
+/*css pt1*/
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================
+   RESET
+========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+    color:white;
+
+    background:
+    radial-gradient(circle at top,#ffdce9 0%,transparent 30%),
+    radial-gradient(circle at bottom,#ffe9cf 0%,transparent 25%),
+    linear-gradient(135deg,#4e0909,#4e0909,#4e0909,#4e0909);
+
+    background-attachment:fixed;
+
+}
+
+/* ==========================================
+   STARS
+========================================== */
+
+.stars{
+
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    opacity:.35;
+
+    background-image:
+    radial-gradient(white 1px,transparent 1px);
+
+    background-size:45px 45px;
+
+    animation:starsMove 70s linear infinite;
+
+    z-index:-5;
+
+}
+
+@keyframes starsMove{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-1000px);
+    }
+
+}
+
+/* ==========================================
+   GLOW
+========================================== */
+
+.glow{
+
+    position:fixed;
+
+    width:450px;
+    height:450px;
+
+    border-radius:50%;
+
+    background:rgba(255,192,203,.18);
+
+    filter:blur(120px);
+
+    top:-120px;
+    right:-120px;
+
+    animation:glowMove 8s ease-in-out infinite alternate;
+
+    z-index:-4;
+
+}
+
+@keyframes glowMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(80px);
+
+    }
+
+}
+
+/* ==========================================
+   LOADER
+========================================== */
+
+#loader{
+
+    position:fixed;
+
+    inset:0;
+
+    background:radial-gradient(circle at center, #5a172d 0%, #350b1a 45%,
+    #1a050c 100%);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+}
+
+.loader-card{
+
+    width:92%;
+    max-width:520px;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    background:rgba(80, 15, 38, .55);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,210,150,.35);
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.6),
+    0 0 35px rgba(150, 40, 70, .35);
+
+}
+
+.loader-card h3{
+
+    font-size:55px;
+
+}
+
+.loader-card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:70px;
+
+    margin:15px 0;
+
+    background:linear-gradient(90deg,#ffd700,#fff7d1,#ffd700);
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+.loader-card p{
+
+    line-height:32px;
+
+    opacity:.95;
+
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+button{
+
+    margin-top:35px;
+
+    padding:16px 45px;
+
+    border:none;
+
+    border-radius:50px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:600;
+
+    background:linear-gradient(
+        135deg, #741d3b, #b84b68, #d9a441
+    );
+
+    color: white;
+
+    box-shadow:
+    0 15px 35px rgba(255,105,180,.45);
+
+    transition:.4s;
+
+}
+
+button:hover{
+
+    transform:translateY(-5px) scale(1.04);
+
+    box-shadow:
+    0 20px 45px rgba(255,170,120,.55);
+
+}
+
+/* ==========================================
+   WEBSITE
+========================================== */
+
+#website{
+
+    display:none;
+
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+}
+
+.hero-card{
+
+    width:100%;
+    max-width:900px;
+
+    padding:70px 50px;
+
+    border-radius:35px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    box-shadow:
+    0 25px 70px rgba(0,0,0,.35),
+    0 0 35px rgba(255,220,150,.25);
+
+}
+
+.hero-card h2{
+
+    letter-spacing:4px;
+
+    font-weight:300;
+
+}
+
+.hero-card h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:95px;
+
+    margin:25px 0;
+
+    background:linear-gradient(90deg,#ffe08a,#fff,#ffe08a);
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+}
+
+.hero-card p{
+
+    font-size:20px;
+
+    line-height:38px;
+
+    max-width:650px;
+
+    margin:auto;
+
+}
+
+/* ==========================================
+   SECTION
+========================================== */
+
+section{
+
+    padding:90px 25px;
+
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.hero-card{
+
+padding:40px 25px;
+
+}
+
+.hero-card h1{
+
+font-size:60px;
+
+}
+
+.loader-card h1{
+
+font-size:48px;
+
+}
+
+.hero-card p{
+
+font-size:17px;
+
+line-height:30px;
+
+}
+
+}
+
+/*csspt2*/
+/* ==========================================
+   LOVE LETTER
+========================================== */
+
+.love-letter{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:120px 20px;
+
+}
+
+.letter{
+
+    width:100%;
+    max-width:850px;
+
+    padding:60px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(25px);
+
+    border:1px solid rgba(255,255,255,.25);
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,.35),
+    0 0 40px rgba(255,215,180,.2);
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.letter::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-120px;
+    right:-120px;
+
+    width:250px;
+    height:250px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:50%;
+
+}
+
+.letter::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-100px;
+    left:-100px;
+
+    width:220px;
+    height:220px;
+
+    background:rgba(255,182,193,.12);
+
+    border-radius:50%;
+
+}
+
+.letter h2{
+
+    font-size:55px;
+
+    text-align:center;
+
+}
+
+.letter h1{
+
+    margin:20px 0;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:75px;
+
+    text-align:center;
+
+    color:#fff3d4;
+
+}
+
+#typing{
+
+    margin-top:30px;
+
+    font-size:20px;
+
+    line-height:40px;
+
+    text-align:justify;
+
+    min-height:280px;
+
+}
+
+/* ==========================================
+   GALLERY
+========================================== */
+
+.gallery{
+
+    padding:120px 20px;
+
+}
+
+.gallery h1{
+
+    text-align:center;
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:80px;
+
+    margin-bottom:70px;
+
+    color:#fff6df;
+
+}
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:35px;
+
+}
+
+.grid img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+    background:#fff;
+
+    padding:10px;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    transition:.5s;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.35);
+
+}
+
+.grid img:nth-child(odd){
+
+    transform:rotate(-3deg);
+
+}
+
+.grid img:nth-child(even){
+
+    transform:rotate(3deg);
+
+}
+
+.grid img:hover{
+
+    transform:scale(1.08) rotate(0deg);
+
+    box-shadow:
+    0 25px 55px rgba(255,180,220,.4);
+
+}
+
+/* ==========================================
+   COUNTDOWN
+========================================== */
+
+.count{
+
+    text-align:center;
+
+    padding:120px 20px;
+
+}
+
+.count h1{
+
+    font-size:90px;
+
+}
+
+.count h2{
+
+    margin-top:20px;
+
+    font-size:38px;
+
+}
+
+.count h3{
+
+    margin-top:30px;
+
+    font-size:65px;
+
+    color:#ffe59e;
+
+}
+
+/* ==========================================
+   ENDING
+========================================== */
+
+.ending{
+
+    text-align:center;
+
+    padding:140px 20px;
+
+}
+
+.ending h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:100px;
+
+    color:#fff5cc;
+
+}
+
+.ending h2{
+
+    margin:20px 0;
+
+    font-size:45px;
+
+}
+
+.ending p{
+
+    max-width:650px;
+
+    margin:auto;
+
+    line-height:36px;
+
+    font-size:20px;
+
+}
+
+/* ==========================================
+   POPUP FOTO
+========================================== */
+
+#popup{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.88);
+
+    z-index:999999;
+
+}
+
+#popupImg{
+
+    width:90%;
+
+    max-width:900px;
+
+    border-radius:20px;
+
+    border:5px solid white;
+    opacity: 0;
+    transform: scale(.85);
+    animation: photoAppear 2s ease forwards;
+
+}
+
+@keyframes photoAppear{
+    0%{
+        opacity: 0;
+        transform: scale(.85);
+    }
+    100%{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#close{
+
+    position:absolute;
+
+    top:30px;
+
+    right:40px;
+
+    font-size:55px;
+
+    color:white;
+
+    cursor:pointer;
+
+}
+
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:768px){
+
+.letter{
+
+padding:35px;
+
+}
+
+.letter h1{
+
+font-size:52px;
+
+}
+
+.gallery h1{
+
+font-size:52px;
+
+}
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+.grid img{
+
+height:280px;
+
+}
+
+.count h3{
+
+font-size:45px;
+
+}
+
+.ending h1{
+
+font-size:60px;
+
+}
+
+}
+
+/*css pt3*/
+/* ================= HEART ================= */
+
+.heart{
+
+position:fixed;
+
+bottom:-50px;
+
+color:#ff4f93;
+
+pointer-events:none;
+
+animation:heartUp linear forwards;
+
+z-index:99;
+
+}
+
+@keyframes heartUp{
+
+0%{
+
+transform:translateY(0) scale(.5);
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) scale(1.8);
+
+opacity:0;
+
+}
+
+}
+
+/* ================= PETAL ================= */
+
+.petal{
+
+position:fixed;
+
+top:-50px;
+
+pointer-events:none;
+
+animation:petalFall linear forwards;
+
+z-index:100;
+
+}
+
+@keyframes petalFall{
+
+to{
+
+transform:
+translateY(120vh)
+rotate(720deg);
+
+opacity:0;
+
+}
+
+}
+
+/* ================= SCROLL ================= */
+
+.hiddenSection{
+
+opacity:0;
+
+transform:translateY(70px);
+
+transition:1s;
+
+}
+
+.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+/* ================= MUSIC ================= */
+
+.musicBtn{
+
+position:fixed;
+
+right:20px;
+
+bottom:20px;
+
+width:60px;
+
+height:60px;
+
+border-radius:50%;
+
+border:none;
+
+font-size:25px;
+
+cursor:pointer;
+
+background:rgba(255,255,255,.2);
+
+backdrop-filter:blur(12px);
+
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+
+z-index:9999;
+
+}
+
+/* ================= FIREWORK ================= */
+
+.spark{
+
+position:fixed;
+
+width:8px;
+
+height:8px;
+
+border-radius:50%;
+
+animation:explode 1.2s forwards;
+
+}
+
+@keyframes explode{
+
+to{
+
+transform:
+translate(var(--x),var(--y));
+
+opacity:0;
+
+}
+}
+
+/*css pt4*/
+/*==============================
+  FLOATING LOVE
+==============================*/
+
+.floating-love{
+
+position:fixed;
+
+font-size:28px;
+
+pointer-events:none;
+
+animation:floatLove 8s linear forwards;
+
+z-index:999;
+
+}
+
+@keyframes floatLove{
+
+0%{
+
+transform:translateY(100vh) scale(.5);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh) rotate(360deg);
+
+opacity:0;
+
+}
+
+}
+
+/*==============================
+  HERO GLOW
+==============================*/
+
+.hero-card{
+
+animation:glowCard 4s ease-in-out infinite alternate;
+
+}
+
+@keyframes glowCard{
+
+0%{
+
+box-shadow:
+0 0 30px rgba(255,180,220,.2);
+
+}
+
+100%{
+
+box-shadow:
+0 0 80px rgba(255,220,150,.5);
+
+}
+
+}
+
+/*==============================
+  SHINING TITLE
+==============================*/
+
+.hero-card h1{
+
+background-size:300%;
+
+animation:shineText 5s linear infinite;
+
+}
+
+@keyframes shineText{
+
+0%{
+
+background-position:0%;
+
+}
+
+100%{
+
+background-position:300%;
+
+}
+
+}
+
+/*==============================
+  ENDING
+==============================*/
+
+.ending{
+
+background:
+
+linear-gradient(to top,
+
+rgba(255,255,255,.05),
+
+transparent);
+
+}
+
+/*==============================
+  FOOTER
+==============================*/
+
+.footer{
+
+padding:40px;
+
+text-align:center;
+
+opacity:.7;
+
+font-size:15px;
+
+}
